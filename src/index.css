@@ -1,0 +1,17 @@
+body{
+    color:rgb(234, 234, 39);
+    background-color: black;
+}
+
+.inputSection{
+    text-align:center;
+    margin-top: 6rem;
+}
+
+input{
+    margin-right: 1.2rem;
+    height: 1.5rem;
+    width: 12rem;
+    border-radius: 3px;
+    
+}
