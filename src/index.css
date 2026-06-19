@@ -15,3 +15,11 @@ input{
     border-radius: 3px;
     
 }
+
+.getBtn{
+    padding: 3px;
+    background-color: yellow;
+    width: 5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
